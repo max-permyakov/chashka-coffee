@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <meta name="description" content="Кофейня «Чашка» в посёлке Южном. Кофе, десерты и роллы. Дозорная улица, 4. Открыто ежедневно с 10:00 до 22:00.">
+  <title>Чашка — кофейня в посёлке Южном</title>
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="topbar wrap">
+    <a class="wordmark" href="#top" aria-label="Чашка, начало страницы">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span>Чашка</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Разделы <span aria-hidden="true"></span></button>
+    <nav id="main-nav" aria-label="Основная навигация">
+      <a href="#menu">Меню</a>
+      <a href="#gallery">Атмосфера</a>
+      <a href="#visit">Контакты</a>
+    </nav>
+    <a class="button button-header" href="#visit">Как добраться</a>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Кофейня в посёлке Южном</p>
+          <h1 id="hero-title">Чашка<span aria-hidden="true">.</span></h1>
+          <p class="hero-line">Кофе, десерты и роллы</p>
+          <p class="hero-description">Загляните за капучино с собой или займите столик у окна на Дозорной.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#menu">Смотреть меню</a>
+            <a class="button button-outline" href="https://yandex.ru/maps/?rtext=~45.161472%2C39.010590&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/window.webp" width="1200" height="900" alt="Горячий напиток с маршмеллоу и пончик на столике у окна в «Чашке»" fetchpriority="high">
+          <figcaption>У окна в «Чашке»</figcaption>
+        </figure>
+      </section>
+
+      <div class="facts" aria-label="Коротко о кофейне">
+        <a class="fact" href="#visit">
+          <span class="fact-icon" aria-hidden="true"><i class="pin-icon"></i></span>
+          <span><span class="fact-title">Дозорная, 4</span><span class="fact-note">посёлок Южный</span></span>
+        </a>
+        <div class="fact">
+          <span class="fact-icon" aria-hidden="true"><i class="clock-icon"></i></span>
+          <span><span class="fact-title">10:00–22:00</span><span class="fact-note">каждый день</span></span>
+        </div>
+        <a class="fact" href="https://yandex.ru/maps/org/chashka/48028917602/reviews/" target="_blank" rel="noopener">
+          <span class="fact-icon star-icon" aria-hidden="true">★</span>
+          <span><span class="fact-title">5,0 на Яндекс Картах</span><span class="fact-note">Хорошее место · 2026</span></span>
+        </a>
+      </div>
+    </div>
+
+    <section class="section wrap" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="menu-title">Меню «Чашки»</h2>
+          <p>Капучино на прогулку, десерт к чаю или роллы на компанию.</p>
+        </div>
+        <a class="button button-light" href="https://yandex.ru/maps/org/chashka/48028917602/menu/" target="_blank" rel="noopener">Полное меню на Картах</a>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img class="menu-photo menu-coffee" src="assets/coffee.webp" width="570" height="760" alt="Кофе на столике у окна" loading="lazy">
+          <div class="menu-card-body">
+            <h3>Кофе</h3>
+            <dl class="price-list">
+              <div><dt>Капучино <small>230 мл</small></dt><dd>170 ₽</dd></div>
+              <div><dt>Латте <small>330 мл</small></dt><dd>190 ₽</dd></div>
+              <div><dt>Раф <small>230 мл</small></dt><dd>290 ₽</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img class="menu-photo" src="assets/pastry.webp" width="650" height="430" alt="Пончик с белой глазурью на тарелке" loading="lazy">
+          <div class="menu-card-body">
+            <h3>К сладкому</h3>
+            <dl class="price-list">
+              <div><dt>Чизкейк «Нью-Йорк»</dt><dd>280 ₽</dd></div>
+              <div><dt>Какао <small>230 мл</small></dt><dd>210 ₽</dd></div>
+              <div><dt>Горячий шоколад <small>180 мл</small></dt><dd>290 ₽</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="menu-card">
+          <img class="menu-photo" src="assets/rolls.webp" width="780" height="439" alt="Ассорти роллов с лососем в чёрных коробках" loading="lazy">
+          <div class="menu-card-body">
+            <h3>Роллы</h3>
+            <dl class="price-list">
+              <div><dt>Филадельфия</dt><dd>570 ₽</dd></div>
+              <div><dt>Калифорния</dt><dd>385 ₽</dd></div>
+              <div><dt>Сет «Южный»</dt><dd>1 700 ₽</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+      <p class="menu-note">Цены из карточки заведения. Актуальные цены можно уточнить в кофейне.</p>
+    </section>
+
+    <section class="gallery-band" id="gallery" aria-labelledby="gallery-title">
+      <div class="section wrap">
+        <div class="section-heading">
+          <div>
+            <h2 id="gallery-title">Загляните внутрь</h2>
+            <p>Столики у окна, зелёные стены и кофейная стойка.</p>
+          </div>
+          <a class="button button-light" href="https://yandex.ru/maps/org/chashka/48028917602/gallery/" target="_blank" rel="noopener">Все фото на Картах</a>
+        </div>
+        <div class="gallery-grid">
+          <a class="gallery-item gallery-interior" href="assets/interior.webp" data-preview="photo">
+            <img src="assets/interior.webp" width="787" height="1050" alt="Зал кофейни со столиками и зелёной стеной" loading="lazy">
+            <span class="gallery-caption">Зал кофейни <span class="media-icon" aria-hidden="true">+</span></span>
+          </a>
+          <a class="gallery-item gallery-counter" href="assets/counter.webp" data-preview="photo">
+            <img src="assets/counter.webp" width="960" height="720" alt="Кофейная стойка «Чашки»" loading="lazy">
+            <span class="gallery-caption">У стойки <span class="media-icon" aria-hidden="true">+</span></span>
+          </a>
+          <a class="gallery-item gallery-video" href="https://yandex.ru/maps/org/chashka/48028917602/gallery/" target="_blank" rel="noopener" data-preview="video" data-video-url="https://runtime.strm.yandex.ru/player/video/vplvcf5ld7lb7msvpsye">
+            <img src="assets/video-poster.webp" width="439" height="780" alt="" loading="lazy">
+            <span class="video-play" aria-hidden="true"></span>
+            <span class="gallery-caption">Смотреть видео</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="visit" aria-labelledby="visit-title">
+      <div class="visit">
+        <div class="visit-content">
+          <h2 id="visit-title">Ждём на Дозорной</h2>
+          <address>
+            <p>Посёлок Южный, Дозорная улица, 4</p>
+            <p>Ежедневно с 10:00 до 22:00</p>
+            <a href="tel:+79180265599">+7 (918) 026-55-99</a>
+          </address>
+          <div class="visit-actions">
+            <a class="button button-gold" href="https://yandex.ru/maps/?rtext=~45.161472%2C39.010590&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут</a>
+            <a class="button button-outline" href="https://t.me/chashka093" target="_blank" rel="noopener">Telegram</a>
+          </div>
+        </div>
+        <div class="visit-map">
+          <iframe title="Чашка на Яндекс Картах" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=39.01059%2C45.161472&amp;z=16&amp;mode=poi&amp;poi%5Bpoint%5D=39.01059%2C45.161472&amp;poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D48028917602" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="wordmark" href="#top" aria-label="Чашка, к началу страницы">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span>Чашка</span>
+    </a>
+    <a class="source-link" href="https://yandex.ru/maps/org/chashka/48028917602/" target="_blank" rel="noopener">Данные, фотографии и видео из Яндекс Карт</a>
+  </footer>
+
+  <dialog class="preview" aria-label="Просмотр галереи">
+    <div class="preview-top">
+      <span class="preview-title"></span>
+      <button class="preview-close" type="button" aria-label="Закрыть">×</button>
+    </div>
+    <div class="preview-content"></div>
+    <a class="preview-source" target="_blank" rel="noopener" hidden>Смотреть на Яндекс Картах</a>
+  </dialog>
+</body>
+</html>
